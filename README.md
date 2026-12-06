@@ -42,3 +42,4 @@ Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso liv
 - **05/11/2025** · Bitcoin Dev Summit (São Paulo Bitcoin Week), powered by Vinteum: [`fotos/2025-11-05`](fotos/2025-11-05) (inclui a capa do evento)
 - **18 e 19/10/2025** · Missão Bitcoin Rio de Janeiro, com banner da UAIBIT: [`fotos/2025-10-18`](fotos/2025-10-18) (inclui a capa do evento)
 - **24/09/2025** · Confraternização BH BitDevs (Belo Horizonte): [`fotos/2025-09-24`](fotos/2025-09-24) (inclui a capa do evento)
+- **23 e 24/08/2025** · Missão Bitcoin Goiânia: [`fotos/2025-08-23`](fotos/2025-08-23) (inclui a capa do evento)
