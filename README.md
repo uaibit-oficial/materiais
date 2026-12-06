@@ -26,6 +26,7 @@ Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso liv
 
 - **01/12/2026** · Confraria Why Bitcoin? (Casa de Vó, BH): [`fotos/2026-12-01`](fotos/2026-12-01)
 - **27/10/2026** · Confraria Why Bitcoin? · O caso Liquid (Casa de Vó, BH): [`fotos/2026-10-27`](fotos/2026-10-27)
+- **29/09/2026** · Confraria Why Bitcoin? · Proteja sua carteira de forma simples (Casa de Vó, BH): [`fotos/2026-09-29`](fotos/2026-09-29)
 - **12/08/2026** · Blockchain.Rio 2026 (Rio de Janeiro): [`fotos/2026-08-12`](fotos/2026-08-12) (inclui a capa do evento)
 - **23/06/2026** · Confraria Why Bitcoin? · Por dentro da blockchain (Casa de Vó, BH): [`fotos/2026-06-23`](fotos/2026-06-23)
 - **26/05/2026** · Bitcoin: Diálogo Socrático, multisig e autocustódia (Casa de Vó, BH): [`fotos/2026-05-26`](fotos/2026-05-26)
