@@ -1,0 +1,21 @@
+# Materiais da UAIBIT
+
+Material aberto dos encontros e projetos da [UAIBIT](https://uaibit.com.br), comunidade de adoção de bitcoin em Minas Gerais.
+
+## Slides dos encontros
+
+| Data | Encontro | Arquivos |
+|---|---|---|
+| 29/09/2026 | Proteja sua carteira de forma simples | [PDF](slides/2026-09-29-proteja-sua-carteira-de-forma-simples.pdf) · [ODP (editável)](slides/2026-09-29-proteja-sua-carteira-de-forma-simples.odp) |
+| 27/10/2026 | O caso Liquid: o que fazer agora? | [Canva](https://canva.link/o-caso-liquid) |
+| 21/01/2026 | Bitcoin: o primeiro contato | [Canva](https://canva.link/bitcoin-o-primeiro-contato) |
+
+Todos os encontros estão em https://uaibit.com.br/#eventos.
+
+## Adesivos "bitcoin aceito aqui"
+
+Arquivos em vetor (SVG) na pasta [`adesivos/`](adesivos): balcão claro, balcão preto, vitrine (normal e espelhado para colar por dentro do vidro) e recorte em plotter. Fonte sugerida: Ubuntu Bold Italic (gratuita); na gráfica, converta o texto em curvas. O símbolo do Bitcoin é de domínio público.
+
+## Contato
+
+contato@uaibit.com.br · [uaibit.com.br/contato](https://uaibit.com.br/contato)
