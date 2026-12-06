@@ -46,3 +46,4 @@ Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso liv
 - **19 a 21/08/2025** · Brasília+TI e bitcoin em pauta no Congresso Nacional (Brasília): [`fotos/2025-08-19`](fotos/2025-08-19) (inclui a capa do evento)
 - **6 e 7/08/2025** · Blockchain.Rio 2025 (Rio de Janeiro), com o encontro Blockchain Leaders: [`fotos/2025-08-06`](fotos/2025-08-06) (inclui a capa do evento)
 - **2 e 3/08/2025** · Missão Bitcoin Recife, com palestra da UAIBIT: [`fotos/2025-08-02`](fotos/2025-08-02) (inclui a capa do evento)
+- **8/07/2025** · Bitcoinização em Jericoacoara (CE), comércio que aceita bitcoin na Bitcoin Beach: [`fotos/2025-07-08`](fotos/2025-07-08) (inclui a capa)
