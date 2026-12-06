@@ -27,7 +27,7 @@ Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso liv
 - **01/12/2026** · Confraria Why Bitcoin? (Casa de Vó, BH): [`fotos/2026-12-01`](fotos/2026-12-01)
 - **27/10/2026** · Confraria Why Bitcoin? · O caso Liquid (Casa de Vó, BH): [`fotos/2026-10-27`](fotos/2026-10-27)
 - **29/09/2026** · Confraria Why Bitcoin? · Proteja sua carteira de forma simples (Casa de Vó, BH): [`fotos/2026-09-29`](fotos/2026-09-29)
-- **12/08/2026** · Blockchain.Rio 2026 (Rio de Janeiro): [`fotos/2026-08-12`](fotos/2026-08-12) (inclui a capa do evento)
+- **12 e 13/08/2026** · Blockchain.Rio 2026 (Rio de Janeiro): [`fotos/2026-08-12`](fotos/2026-08-12) (inclui a capa do evento)
 - **23/06/2026** · Confraria Why Bitcoin? · Por dentro da blockchain (Casa de Vó, BH): [`fotos/2026-06-23`](fotos/2026-06-23)
 - **26/05/2026** · Bitcoin: Diálogo Socrático, multisig e autocustódia (Casa de Vó, BH): [`fotos/2026-05-26`](fotos/2026-05-26)
 - **22/04/2026** · Bitcoin: Diálogo Socrático · abril (Casa de Vó, BH): [`fotos/2026-04-22`](fotos/2026-04-22)
@@ -41,3 +41,4 @@ Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso liv
 - **06/11/2025** · OranjeBTC Summit (São Paulo), com Michael Saylor, Ulrich e empresas do setor: [`fotos/2025-11-06`](fotos/2025-11-06) (inclui a capa do evento)
 - **05/11/2025** · Bitcoin Dev Summit (São Paulo Bitcoin Week), powered by Vinteum: [`fotos/2025-11-05`](fotos/2025-11-05) (inclui a capa do evento)
 - **18 e 19/10/2025** · Missão Bitcoin Rio de Janeiro, com banner da UAIBIT: [`fotos/2025-10-18`](fotos/2025-10-18) (inclui a capa do evento)
+- **24/09/2025** · Confraternização BH BitDevs (Belo Horizonte): [`fotos/2025-09-24`](fotos/2025-09-24) (inclui a capa do evento)
