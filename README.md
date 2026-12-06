@@ -44,3 +44,4 @@ Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso liv
 - **24/09/2025** · Confraternização BH BitDevs (Belo Horizonte): [`fotos/2025-09-24`](fotos/2025-09-24) (inclui a capa do evento)
 - **23 e 24/08/2025** · Missão Bitcoin Goiânia: [`fotos/2025-08-23`](fotos/2025-08-23) (inclui a capa do evento)
 - **19 a 21/08/2025** · Brasília+TI e bitcoin em pauta no Congresso Nacional (Brasília): [`fotos/2025-08-19`](fotos/2025-08-19) (inclui a capa do evento)
+- **6 e 7/08/2025** · Blockchain.Rio 2025 (Rio de Janeiro), com o encontro Blockchain Leaders: [`fotos/2025-08-06`](fotos/2025-08-06) (inclui a capa do evento)
