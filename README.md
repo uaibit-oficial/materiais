@@ -43,3 +43,4 @@ Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso liv
 - **18 e 19/10/2025** · Missão Bitcoin Rio de Janeiro, com banner da UAIBIT: [`fotos/2025-10-18`](fotos/2025-10-18) (inclui a capa do evento)
 - **24/09/2025** · Confraternização BH BitDevs (Belo Horizonte): [`fotos/2025-09-24`](fotos/2025-09-24) (inclui a capa do evento)
 - **23 e 24/08/2025** · Missão Bitcoin Goiânia: [`fotos/2025-08-23`](fotos/2025-08-23) (inclui a capa do evento)
+- **19 a 21/08/2025** · Brasília+TI e bitcoin em pauta no Congresso Nacional (Brasília): [`fotos/2025-08-19`](fotos/2025-08-19) (inclui a capa do evento)
