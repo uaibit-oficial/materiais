@@ -36,4 +36,4 @@ Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso liv
 - **26 a 28/02/2026** · bitcoin++ Exploits Edition (Florianópolis), parceria UAIBIT, Fedi e bitcoin++: [`fotos/2026-02-26`](fotos/2026-02-26) (inclui a capa do evento)
 - **21/01/2026** · Bitcoin: o primeiro contato (Casa de Vó, BH): [`fotos/2026-01-21`](fotos/2026-01-21)
 - **06/12/2025** · Missão Bitcoin São Paulo, despedida da turnê Busão do 38tão: [`fotos/2025-12-06`](fotos/2025-12-06) (inclui a capa do evento)
-- **16/11/2025** · Missão Bitcoin (Curitiba), palestra da UAIBIT: [`fotos/2025-11-16`](fotos/2025-11-16) (inclui a capa do evento)
+- **16/11/2025** · Missão Bitcoin (Curitiba): palestra da UAIBIT, bitcoinização da CM System e airsoft: [`fotos/2025-11-16`](fotos/2025-11-16) (inclui a capa do evento)
