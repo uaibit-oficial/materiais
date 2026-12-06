@@ -19,3 +19,9 @@ Arquivos em vetor (SVG) na pasta [`adesivos/`](adesivos): balcão claro, balcão
 ## Contato
 
 contato@uaibit.com.br · [uaibit.com.br/contato](https://uaibit.com.br/contato)
+
+## Fotos dos encontros
+
+Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso livre para divulgar a UAIBIT e seus parceiros, citando a fonte.
+
+- **01/12/2026** · Confraria Why Bitcoin? (Casa de Vó, BH): [`fotos/2026-12-01`](fotos/2026-12-01)
