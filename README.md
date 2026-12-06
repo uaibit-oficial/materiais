@@ -27,3 +27,4 @@ Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso liv
 - **01/12/2026** · Confraria Why Bitcoin? (Casa de Vó, BH): [`fotos/2026-12-01`](fotos/2026-12-01)
 - **27/10/2026** · Confraria Why Bitcoin? · O caso Liquid (Casa de Vó, BH): [`fotos/2026-10-27`](fotos/2026-10-27)
 - **11/03/2026** · Bitcoin: o segundo encontro (Casa de Vó, BH): [`fotos/2026-03-11`](fotos/2026-03-11)
+- **26 a 28/02/2026** · bitcoin++ Exploits Edition (Florianópolis), parceria UAIBIT, Fedi e bitcoin++: [`fotos/2026-02-26`](fotos/2026-02-26) (inclui a capa do evento)
