@@ -37,4 +37,5 @@ Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso liv
 - **21/01/2026** · Bitcoin: o primeiro contato (Casa de Vó, BH): [`fotos/2026-01-21`](fotos/2026-01-21)
 - **06/12/2025** · Missão Bitcoin São Paulo, despedida da turnê Busão do 38tão: [`fotos/2025-12-06`](fotos/2025-12-06) (inclui a capa do evento)
 - **16/11/2025** · Missão Bitcoin (Curitiba): palestra da UAIBIT, bitcoinização da CM System e airsoft: [`fotos/2025-11-16`](fotos/2025-11-16) (inclui a capa do evento)
-- **7 e 8/11/2025** · Satsconf 2025 (São Paulo): stand UAIBIT na Bitcoin Confederation, palestras de economias circulares e Fedi: [`fotos/2025-11-07`](fotos/2025-11-07) (inclui a capa do evento)
+- **7 e 8/11/2025** · Satsconf 2025 (São Paulo): stand UAIBIT na Bitcoin Confederation (bitcoinconfederation.org), palestras de economias circulares e Fedi: [`fotos/2025-11-07`](fotos/2025-11-07) (inclui a capa do evento)
+- **05/11/2025** · Bitcoin Dev Summit (São Paulo Bitcoin Week), powered by Vinteum: [`fotos/2025-11-05`](fotos/2025-11-05) (inclui a capa do evento)
