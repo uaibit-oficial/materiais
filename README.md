@@ -49,4 +49,5 @@ Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso liv
 - **8/07/2025** · Bitcoinização em Jericoacoara (CE), comércio que aceita bitcoin na Bitcoin Beach: [`fotos/2025-07-08`](fotos/2025-07-08) (inclui a capa)
 - **6 e 7/07/2025** · Missão Bitcoin Fortaleza, com workshop e atividades (jiu-jitsu na Gracie Fortaleza): [`fotos/2025-07-06`](fotos/2025-07-06) (inclui a capa do evento)
 - **30/04/2025** · Web Summit Rio 2025 (Rio de Janeiro): [`fotos/2025-04-30`](fotos/2025-04-30) (inclui a capa do evento)
+- **26 e 27/04/2025** · Missão Bitcoin Salvador, com palestras, workshop e comunidade: [`fotos/2025-04-26`](fotos/2025-04-26) (inclui a capa do evento)
 - **21/04/2025** · 1º Workshop Lightning da UAIBIT (Belo Horizonte), com apoio da AQUA: [`fotos/2025-04-21`](fotos/2025-04-21) (inclui a capa)
