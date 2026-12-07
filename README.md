@@ -50,4 +50,6 @@ Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso liv
 - **6 e 7/07/2025** · Missão Bitcoin Fortaleza, com workshop e atividades (jiu-jitsu na Gracie Fortaleza): [`fotos/2025-07-06`](fotos/2025-07-06) (inclui a capa do evento)
 - **30/04/2025** · Web Summit Rio 2025 (Rio de Janeiro): [`fotos/2025-04-30`](fotos/2025-04-30) (inclui a capa do evento)
 - **26 e 27/04/2025** · Missão Bitcoin Salvador, com palestras, workshop e comunidade: [`fotos/2025-04-26`](fotos/2025-04-26) (inclui a capa do evento)
+- **24 e 25/04/2025** · MTM – Minas Travel Market (Belo Horizonte): [`fotos/2025-04-24`](fotos/2025-04-24) (inclui a capa do evento)
 - **21/04/2025** · 1º Workshop Lightning da UAIBIT (Belo Horizonte), com apoio da AQUA: [`fotos/2025-04-21`](fotos/2025-04-21) (inclui a capa)
+- **14 e 15/04/2025** · WTM Latin America – World Travel Market (São Paulo): [`fotos/2025-04-14`](fotos/2025-04-14) (inclui a capa do evento)
