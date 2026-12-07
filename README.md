@@ -53,3 +53,4 @@ Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso liv
 - **24 e 25/04/2025** · MTM – Minas Travel Market (Belo Horizonte): [`fotos/2025-04-24`](fotos/2025-04-24) (inclui a capa do evento)
 - **21/04/2025** · 1º Workshop Lightning da UAIBIT (Belo Horizonte), com apoio da AQUA: [`fotos/2025-04-21`](fotos/2025-04-21) (inclui a capa)
 - **14 e 15/04/2025** · WTM Latin America – World Travel Market (São Paulo): [`fotos/2025-04-14`](fotos/2025-04-14) (inclui a capa do evento)
+- **13/04/2025** · Encontro Lagoa Bitcoin com Eros Biondini: [`fotos/2025-04-13`](fotos/2025-04-13) (inclui a capa)
