@@ -16,6 +16,10 @@ Todos os encontros estão em https://uaibit.com.br/#eventos.
 
 Arquivos em vetor (SVG) na pasta [`adesivos/`](adesivos): balcão claro, balcão preto, vitrine (normal e espelhado para colar por dentro do vidro) e recorte em plotter. Fonte sugerida: Ubuntu Bold Italic (gratuita); na gráfica, converta o texto em curvas. O símbolo do Bitcoin é de domínio público.
 
+## Parceiros
+
+- **Rádio Bitcoin** ([radiobitcoin.org](https://radiobitcoin.org)), música autoral, mercado e cripto 24 horas no ar: logo e banner em [`parceiros`](parceiros).
+
 ## Contato
 
 contato@uaibit.com.br · [uaibit.com.br/contato](https://uaibit.com.br/contato)
