@@ -19,6 +19,7 @@ Arquivos em vetor (SVG) na pasta [`adesivos/`](adesivos): balcão claro, balcão
 ## Parceiros
 
 - **Rádio Bitcoin** ([radiobitcoin.org](https://radiobitcoin.org)), música autoral, mercado e cripto 24 horas no ar: logo e banner em [`parceiros`](parceiros).
+- **Stackbit** ([stackbit.me](https://stackbit.me/)), loja brasileira de metalwallets e acessórios para carteiras de hardware: logo em [`parceiros`](parceiros).
 
 ## Contato
 
