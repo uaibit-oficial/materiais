@@ -24,6 +24,7 @@ contato@uaibit.com.br · [uaibit.com.br/contato](https://uaibit.com.br/contato)
 
 Seleção para divulgação e portfólio com parceiros e patrocinadores. Uso livre para divulgar a UAIBIT e seus parceiros, citando a fonte.
 
+- **12 e 13/12/2026** · Missão Bitcoin International Edition, 3ª edição (Ciudad del Este, Paraguai): [`fotos/2026-12-12`](fotos/2026-12-12) (arte de divulgação do evento; a UAIBIT estará presente)
 - **01/12/2026** · Confraria Why Bitcoin? (Casa de Vó, BH): [`fotos/2026-12-01`](fotos/2026-12-01)
 - **27/10/2026** · Confraria Why Bitcoin? · O caso Liquid (Casa de Vó, BH): [`fotos/2026-10-27`](fotos/2026-10-27)
 - **29/09/2026** · Confraria Why Bitcoin? · Proteja sua carteira de forma simples (Casa de Vó, BH): [`fotos/2026-09-29`](fotos/2026-09-29)
